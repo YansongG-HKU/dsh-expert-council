@@ -1,14 +1,14 @@
 # 专家团 · dsh-expert-council
 
 [![CI](https://github.com/YansongG-HKU/dsh-expert-council/actions/workflows/ci.yml/badge.svg)](https://github.com/YansongG-HKU/dsh-expert-council/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Node](https://img.shields.io/badge/node-%3E%3D22-brightgreen)](package.json)
 
 > 一句话，召集一群专家给你做一次**有纪律、可追溯**的评审。不是多开几个聊天，也不是让一个模型扮演五个角色：Host 会为每位专家**各发一次独立模型调用**，只对真正分歧做交叉质询，最后主持裁决并留下完整报告。
 
 [English](README.en.md) · [规格](docs/SPEC.md) · [更新日志](CHANGELOG.md) · [贡献指南](CONTRIBUTING.md) · [与 Agent Teams 的对照](docs/BENCHMARK.md)
 
-DeepSeek Harness 插件（MIT 开源）：https://github.com/YansongG-HKU/dsh-expert-council
+DeepSeek Harness 插件（MITNC-1.0 许可）：https://github.com/YansongG-HKU/dsh-expert-council
 
 > **兼容性（DSH 0.3.0-rc.2，2026-12-15 实测）**：只读公开接口（tools / systemPrompt / commands / webServer / slots / locale / llm）逐条核对，与 0.2.2-rc.5 相比无本插件依赖的破坏性变化；本地回归 76/76 通过，真实桌面运行时仍可完成多专家会诊与并行交付合并。
 
