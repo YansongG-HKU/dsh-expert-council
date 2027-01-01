@@ -10,7 +10,7 @@
 
 DeepSeek Harness 插件（MITNC-1.0 许可）：https://github.com/YansongG-HKU/dsh-expert-council
 
-> **兼容性（DSH 0.3.0-rc.2，2026-12-15 实测）**：只读公开接口（tools / systemPrompt / commands / webServer / slots / locale / llm）逐条核对，与 0.2.2-rc.5 相比无本插件依赖的破坏性变化；本地回归 76/76 通过，真实桌面运行时仍可完成多专家会诊与并行交付合并。
+> **兼容性（DSH 0.4.0-rc.2，2027-01-01 实测）**：只读公开接口（tools / systemPrompt / commands / webServer / slots / locale / llm）逐条核对，与 0.2.2-rc.5 相比无本插件依赖的破坏性变化；本地回归 76/76 通过，真实桌面运行时仍可完成多专家会诊与并行交付合并。
 
 Host 拥有专家镜头名册与 6 个专业领域包、用户自定义层、合作规范、真实运行执行器（LLM 调用编排）、token 记账与决策台账；Client 提供侧边栏面板与详情页；模型侧有一个工具 `expert_council`，人类侧有一条命令 `/experts`。三者写同一份台账。
 

@@ -1,4 +1,8 @@
 {
+  "meta": {
+    "title": "Expert council",
+    "description": "Disciplined expert panels with an independent model call per expert, cross-examination of real disagreements, a chaired verdict, Markdown reports and a decision ledger."
+  },
   "name": "Expert Council",
   "description": "Disciplined expert panels: explicit lenses, evidence gates, cross-examination, recorded dissent, token budgets and a decision ledger.",
   "panel": {
